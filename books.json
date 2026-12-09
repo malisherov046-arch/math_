@@ -1,0 +1,14 @@
+{
+  "books": [
+    {"title": "Usmonov 1-qism", "topics": [
+      {"title": "Viyet teoremasi", "count": 40,
+       "videos": {"default": "https://youtube.com/PASTE_LINK"},
+       "problems": {"1": {"q": "x^2 - 5x + 6 = 0 tenglama ildizlari yig'indisi?", "answer": "5"}}},
+      {"title": "Kvadrat tenglamalar", "count": 40}
+    ]},
+    {"title": "Usmonov 2-qism", "topics": [{"title": "Mavzu nomi", "count": 30}]},
+    {"title": "Usmonov 3-qism", "topics": [{"title": "Mavzu nomi", "count": 30}]},
+    {"title": "Geometriya", "topics": [{"title": "Uchburchaklar", "count": 30}]},
+    {"title": "Stereometriya", "topics": [{"title": "Prizma va piramida", "count": 30}]}
+  ]
+}
